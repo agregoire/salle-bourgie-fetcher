@@ -1,0 +1,17 @@
+{
+  "name": "salle-bourgie-fetcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scrapes the Salle Bourgie concert calendar into a CSV.",
+  "scripts": {
+    "scrape": "node scrape.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2"
+  },
+  "license": "MIT"
+}
